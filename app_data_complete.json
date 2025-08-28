@@ -1,0 +1,208 @@
+{
+  "project_info": {
+    "title": "Importancia del Autoexamen de Seno en la prevención y detección del Cáncer de Mama",
+    "subtitle": "Un proyecto educativo desarrollado por estudiantes del Liceo Fesan 2025",
+    "video_url": "https://youtube.com/shorts/4qCpINe85Mk?si=NMwbVzKcmqBOXm5v",
+    "estudiantes": [
+      "MANUELA LÓPEZ MEDINA"
+    ]
+  },
+  "statistics": {
+    "global": [
+      {
+        "indicador": "Casos nuevos anuales mundial (2022)",
+        "valor": 2300000.0,
+        "fuente": "OMS 2024"
+      },
+      {
+        "indicador": "Muertes anuales mundial (2022)",
+        "valor": 670000.0,
+        "fuente": "OMS 2024"
+      },
+      {
+        "indicador": "Casos América Latina (2022)",
+        "valor": 525000.0,
+        "fuente": "OPS 2024"
+      },
+      {
+        "indicador": "Incidencia Colombia anual",
+        "valor": 13376.0,
+        "fuente": "INC Colombia"
+      },
+      {
+        "indicador": "Tasa mortalidad Colombia",
+        "valor": 2226.0,
+        "fuente": "MinSalud"
+      },
+      {
+        "indicador": "Supervivencia países altos ingresos (%)",
+        "valor": 83.0,
+        "fuente": "Nature Medicine 2025"
+      },
+      {
+        "indicador": "Supervivencia países bajos ingresos (%)",
+        "valor": 50.0,
+        "fuente": "Nature Medicine 2025"
+      },
+      {
+        "indicador": "Detección temprana Colombia (%)",
+        "valor": 68.4,
+        "fuente": "SIVIGILA"
+      }
+    ],
+    "surveys": [
+      {
+        "pregunta": "¿Conoce la técnica correcta del autoexamen?",
+        "si_porcentaje": 58.8,
+        "no_porcentaje": 41.2
+      },
+      {
+        "pregunta": "¿Realiza el autoexamen mensualmente?",
+        "si_porcentaje": 41.2,
+        "no_porcentaje": 58.8
+      },
+      {
+        "pregunta": "¿Sabe cuándo realizarlo en el ciclo?",
+        "si_porcentaje": 67.5,
+        "no_porcentaje": 32.5
+      },
+      {
+        "pregunta": "¿Conoce los signos de alarma?",
+        "si_porcentaje": 72.3,
+        "no_porcentaje": 27.7
+      },
+      {
+        "pregunta": "¿Ha recibido información médica?",
+        "si_porcentaje": 46.0,
+        "no_porcentaje": 54.0
+      },
+      {
+        "pregunta": "¿Se siente segura realizándolo?",
+        "si_porcentaje": 34.1,
+        "no_porcentaje": 65.9
+      },
+      {
+        "pregunta": "¿Consulta médico ante dudas?",
+        "si_porcentaje": 84.2,
+        "no_porcentaje": 15.8
+      },
+      {
+        "pregunta": "¿Conoce factores de riesgo?",
+        "si_porcentaje": 63.7,
+        "no_porcentaje": 36.3
+      }
+    ]
+  },
+  "medical_info": {
+    "warning_signs": [
+      {
+        "signo": "Bulto nuevo en mama o axila",
+        "frecuencia_deteccion": 89,
+        "nivel_urgencia": "Alta"
+      },
+      {
+        "signo": "Cambio en tamaño o forma",
+        "frecuencia_deteccion": 76,
+        "nivel_urgencia": "Alta"
+      },
+      {
+        "signo": "Hoyuelos en la piel",
+        "frecuencia_deteccion": 68,
+        "nivel_urgencia": "Media"
+      },
+      {
+        "signo": "Enrojecimiento o descamación",
+        "frecuencia_deteccion": 45,
+        "nivel_urgencia": "Media"
+      },
+      {
+        "signo": "Secreción del pezón",
+        "frecuencia_deteccion": 52,
+        "nivel_urgencia": "Alta"
+      },
+      {
+        "signo": "Retracción del pezón",
+        "frecuencia_deteccion": 41,
+        "nivel_urgencia": "Alta"
+      },
+      {
+        "signo": "Dolor persistente",
+        "frecuencia_deteccion": 23,
+        "nivel_urgencia": "Baja"
+      },
+      {
+        "signo": "Engrosamiento del tejido",
+        "frecuencia_deteccion": 67,
+        "nivel_urgencia": "Media"
+      },
+      {
+        "signo": "Inflamación de ganglios",
+        "frecuencia_deteccion": 34,
+        "nivel_urgencia": "Alta"
+      },
+      {
+        "signo": "Piel tipo 'cáscara de naranja'",
+        "frecuencia_deteccion": 55,
+        "nivel_urgencia": "Media"
+      }
+    ],
+    "technique_steps": [
+      {
+        "paso": 1,
+        "titulo": "Preparación e inspección inicial",
+        "descripcion": "Elegir fecha fija mensual, 3-5 días después del período menstrual",
+        "tiempo_estimado": 2
+      },
+      {
+        "paso": 2,
+        "titulo": "Examen frente al espejo - brazos abajo",
+        "descripcion": "Observar simetría, contorno, coloración y textura de la piel",
+        "tiempo_estimado": 3
+      },
+      {
+        "paso": 3,
+        "titulo": "Examen frente al espejo - brazos arriba",
+        "descripcion": "Buscar cambios de forma, hoyuelos o retracciones",
+        "tiempo_estimado": 2
+      },
+      {
+        "paso": 4,
+        "titulo": "Examen frente al espejo - manos en caderas",
+        "descripcion": "Contraer músculos pectorales para detectar adherencias",
+        "tiempo_estimado": 2
+      },
+      {
+        "paso": 5,
+        "titulo": "Palpación de pie - movimientos circulares",
+        "descripcion": "Palpar con yemas de dedos, presión suave a firme",
+        "tiempo_estimado": 5
+      },
+      {
+        "paso": 6,
+        "titulo": "Palpación acostada - sistemática",
+        "descripcion": "Posición cómoda, brazo tras cabeza, movimientos sistemáticos",
+        "tiempo_estimado": 8
+      },
+      {
+        "paso": 7,
+        "titulo": "Examen de axilas y clavículas",
+        "descripcion": "Palpar ganglios linfáticos desde axila hasta clavícula",
+        "tiempo_estimado": 3
+      },
+      {
+        "paso": 8,
+        "titulo": "Verificación de pezones",
+        "descripcion": "Presionar suavemente para detectar secreciones",
+        "tiempo_estimado": 2
+      }
+    ]
+  },
+  "key_facts": [
+    "El cáncer de mama es el más frecuente en mujeres a nivel mundial",
+    "En 2022 se diagnosticaron 2.3 millones de casos nuevos globalmente",
+    "83% de supervivencia en países de altos ingresos vs 50% en países de bajos ingresos",
+    "El 66% de casos se detectan en fase localizada cuando el tratamiento es más efectivo",
+    "Una de cada 8 mujeres desarrollará cáncer de mama en su vida",
+    "La detección temprana puede reducir la mortalidad hasta un 40%"
+  ]
+}

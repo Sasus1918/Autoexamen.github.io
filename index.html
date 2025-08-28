@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplicación educativa sobre la importancia del autoexamen de seno para la prevención y detección del cáncer de mama.">
+    <title>Autoexamen de Seno - Prevención del Cáncer de Mama</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero__content">
+                <h1 class="hero__title animate-on-scroll">
+                    Importancia del Autoexamen de Seno en la prevención y detección del Cáncer de Mama
+                </h1>
+                <div class="hero__team animate-on-scroll">
+                    <p class="team-intro">Proyecto desarrollado por:</p>
+                    <div class="student-names">
+                        <span class="student-name">MANUELA LÓPEZ MEDINA</span>
+                      
+                </div>
+                <p class="hero__subtitle animate-on-scroll">
+                     Un programa que promueve el autoexamen de seno entre estudiantes de grado 8, 9 y 10 del Liceo Fesan para prevenir y detectar tempranamente el cáncer de mama, fomentando el autocuidado y la conciencia en salud.
+                </p>
+                <div class="hero__video animate-on-scroll">
+                    <iframe 
+                        src="https://www.youtube.com/embed/4qCpINe85Mk" 
+                        title="Video del Proyecto Autoexamen de Seno"
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <blockquote class="hero__quote animate-on-scroll">
+                    "La detección temprana salva vidas. Cada mujer tiene el poder de cuidar su salud."
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Statistics Section -->
+    <section id="statistics" class="key-statistics">
+        <div class="container">
+            <h2 class="section__title animate-on-scroll">Estadísticas Clave</h2>
+            <div class="stats-grid">
+                <div class="stat-card animate-on-scroll">
+                    <div class="stat-number">2.3M</div>
+                    <div class="stat-label">Casos nuevos globales (2022)</div>
+                </div>
+                <div class="stat-card animate-on-scroll">
+                    <div class="stat-number">670K</div>
+                    <div class="stat-label">Muertes anuales</div>
+                </div>
+                <div class="stat-card animate-on-scroll">
+                    <div class="stat-number">13,376</div>
+                    <div class="stat-label">Casos anuales en Colombia</div>
+                </div>
+                <div class="stat-card animate-on-scroll">
+                    <div class="stat-number">40%</div>
+                    <div class="stat-label">Reducción de mortalidad con detección temprana</div>
+                </div>
+            </div>
+            
+            <div class="comparison-section animate-on-scroll">
+                <h3>Disparidad Global en Supervivencia</h3>
+                <div class="comparison-cards">
+                    <div class="comparison-card high-income">
+                        <div class="comparison-number">83%</div>
+                        <div class="comparison-label">Supervivencia en países de altos ingresos</div>
+                    </div>
+                    <div class="comparison-card low-income">
+                        <div class="comparison-number">50%</div>
+                        <div class="comparison-label">Supervivencia en países de bajos ingresos</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Self-Exam Technique Section -->
+    <section id="technique" class="technique">
+        <div class="container">
+            <h2 class="section__title animate-on-scroll">Técnica Completa del Autoexamen</h2>
+            <p class="technique__intro animate-on-scroll">
+                Dedica 25-30 minutos mensualmente, entre 3-5 días después del período menstrual. Si no hay menstruación, elige el mismo día cada mes.
+            </p>
+            
+            <div class="technique__steps">
+                <div class="step-card animate-on-scroll" data-step="0">
+                    <div class="step-header" data-step="0">
+                        <div class="step-number">1</div>
+                        <h3>Preparación e inspección inicial</h3>
+                        <div class="step-time">2 min</div>
+                        <button class="step-toggle">+</button>
+                    </div>
+                    <div class="step-content">
+                        <p class="step-description">Elegir fecha fija mensual, 3-5 días después del período menstrual</p>
+                        <div class="step-details">
+                            <p><strong>Detalles completos:</strong> El momento ideal es cuando las hormonas están más estables y las mamas menos sensibles. Si ya no hay menstruación, elegir el mismo día cada mes.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-card animate-on-scroll" data-step="1">
+                    <div class="step-header" data-step="1">
+                        <div class="step-number">2</div>
+                        <h3>Examen frente al espejo - brazos abajo</h3>
+                        <div class="step-time">3 min</div>
+                        <button class="step-toggle">+</button>
+                    </div>
+                    <div class="step-content">
+                        <p class="step-description">Observar simetría, contorno, coloración y textura de la piel</p>
+                        <div class="step-details">
+                            <p><strong>Detalles completos:</strong> Buscar diferencias entre ambas mamas, cambios en el tamaño, forma, color de la piel o presencia de hoyuelos.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-card animate-on-scroll" data-step="2">
+                    <div class="step-header" data-step="2">
+                        <div class="step-number">3</div>
+                        <h3>Examen frente al espejo - brazos arriba</h3>
+                        <div class="step-time">2 min</div>
+                        <button class="step-toggle">+</button>
+                    </div>
+                    <div class="step-content">
+                        <p class="step-description">Buscar cambios de forma, hoyuelos o retracciones</p>
+                        <div class="step-details">
+                            <p><strong>Detalles completos:</strong> Levantar ambos brazos por encima de la cabeza y observar si hay cambios en el contorno o retracciones de la piel.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-card animate-on-scroll" data-step="3">
+                    <div class="step-header" data-step="3">
+                        <div class="step-number">4</div>
+                        <h3>Examen frente al espejo - manos en caderas</h3>
+                        <div class="step-time">2 min</div>
+                        <button class="step-toggle">+</button>
+                    </div>
+                    <div class="step-content">
+                        <p class="step-description">Contraer músculos pectorales para detectar adherencias</p>
+                        <div class="step-details">
+                            <p><strong>Detalles completos:</strong> Colocar las manos en las caderas y presionar firmemente, esto contrae los músculos pectorales y puede revelar cambios sutiles.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-card animate-on-scroll" data-step="4">
+                    <div class="step-header" data-step="4">
+                        <div class="step-number">5</div>
+                        <h3>Palpación de pie - movimientos circulares</h3>
+                        <div class="step-time">5 min</div>
+                        <button class="step-toggle">+</button>
+                    </div>
+                    <div class="step-content">
+                        <p class="step-description">Palpar con yemas de dedos, presión suave a firme</p>
+                        <div class="step-details">
+                            <p><strong>Detalles completos:</strong> Usar las yemas de los tres dedos medios, realizar movimientos circulares desde la periferia hacia el pezón, cubriendo toda la mama.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-card animate-on-scroll" data-step="5">
+                    <div class="step-header" data-step="5">
+                        <div class="step-number">6</div>
+                        <h3>Palpación acostada - sistemática</h3>
+                        <div class="step-time">8 min</div>
+                        <button class="step-toggle">+</button>
+                    </div>
+                    <div class="step-content">
+                        <p class="step-description">Posición cómoda, brazo tras cabeza, movimientos sistemáticos</p>
+                        <div class="step-details">
+                            <p><strong>Detalles completos:</strong> Acostarse con una almohada bajo el hombro, brazo detrás de la cabeza. Esta posición distribuye uniformemente el tejido mamario.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-card animate-on-scroll" data-step="6">
+                    <div class="step-header" data-step="6">
+                        <div class="step-number">7</div>
+                        <h3>Examen de axilas y clavículas</h3>
+                        <div class="step-time">3 min</div>
+                        <button class="step-toggle">+</button>
+                    </div>
+                    <div class="step-content">
+                        <p class="step-description">Palpar ganglios linfáticos desde axila hasta clavícula</p>
+                        <div class="step-details">
+                            <p><strong>Detalles completos:</strong> Con el brazo ligeramente elevado, palpar la axila, área supraclavicular e infraclavicular buscando ganglios aumentados.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-card animate-on-scroll" data-step="7">
+                    <div class="step-header" data-step="7">
+                        <div class="step-number">8</div>
+                        <h3>Verificación de pezones</h3>
+                        <div class="step-time">2 min</div>
+                        <button class="step-toggle">+</button>
+                    </div>
+                    <div class="step-content">
+                        <p class="step-description">Presionar suavemente para detectar secreciones</p>
+                        <div class="step-details">
+                            <p><strong>Detalles completos:</strong> Presionar suavemente el pezón entre el pulgar e índice, observar si hay secreción. Cualquier líquido debe consultarse con el médico.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Warning Signs Section -->
+    <section id="warning-signs" class="warning-signs">
+        <div class="container">
+            <h2 class="section__title animate-on-scroll">Signos de Alarma Completos</h2>
+            <div class="warning-grid">
+                <div class="warning-card high-urgency animate-on-scroll">
+                    <div class="urgency-badge">Alta Urgencia</div>
+                    <ul>
+                        <li><strong>Bulto nuevo en mama o axila:</strong> Masa palpable nueva, dura o blanda, que no estaba presente anteriormente</li>
+                        <li><strong>Cambio en tamaño o forma:</strong> Asimetría nueva entre las mamas o modificación visible del contorno</li>
+                        <li><strong>Secreción del pezón:</strong> Cualquier líquido que salga del pezón fuera del período de lactancia</li>
+                        <li><strong>Retracción del pezón:</strong> Pezón que se invierte hacia adentro sin causa aparente</li>
+                        <li><strong>Inflamación de ganglios:</strong> Ganglios linfáticos palpables en axila, clavícula o cuello</li>
+                    </ul>
+                </div>
+                
+                <div class="warning-card medium-urgency animate-on-scroll">
+                    <div class="urgency-badge">Urgencia Media</div>
+                    <ul>
+                        <li><strong>Hoyuelos en la piel:</strong> Depresiones o hundimientos en la superficie de la piel mamaria</li>
+                        <li><strong>Enrojecimiento o descamación:</strong> Cambios en el color o textura de la piel, especialmente persistentes</li>
+                        <li><strong>Engrosamiento del tejido:</strong> Zona de la mama que se siente más densa o espesa que el resto</li>
+                        <li><strong>Piel tipo cáscara de naranja:</strong> Textura rugosa o con poros dilatados en la superficie mamaria</li>
+                    </ul>
+                </div>
+                
+                <div class="warning-card low-urgency animate-on-scroll">
+                    <div class="urgency-badge">Monitorear</div>
+                    <ul>
+                        <li><strong>Dolor persistente:</strong> Dolor que no varía con el ciclo menstrual y persiste en el tiempo</li>
+                    </ul>
+                    <p class="note">Nota: Consultar siempre con un médico ante cualquier cambio inusual</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scientific Information -->
+    <section id="scientific-info" class="scientific-info">
+        <div class="container">
+            <h2 class="section__title animate-on-scroll">Información Científica</h2>
+            
+            <div class="info-grid">
+                <div class="info-card animate-on-scroll">
+                    <h3>Factores de Riesgo No Modificables</h3>
+                    <ul>
+                        <li>Sexo femenino (99% de casos)</li>
+                        <li>Edad avanzada (riesgo aumenta con edad)</li>
+                        <li>Antecedentes familiares de cáncer de mama</li>
+                        <li>Mutaciones genéticas (BRCA1, BRCA2)</li>
+                        <li>Exposición previa a radiación torácica</li>
+                        <li>Menstruación temprana (antes de 12 años)</li>
+                        <li>Menopausia tardía (después de 55 años)</li>
+                    </ul>
+                </div>
+                
+                <div class="info-card animate-on-scroll">
+                    <h3>Factores de Riesgo Modificables</h3>
+                    <ul>
+                        <li>Obesidad y sobrepeso</li>
+                        <li>Consumo de alcohol</li>
+                        <li>Inactividad física</li>
+                        <li>No haber amamantado</li>
+                        <li>Uso prolongado de anticonceptivos orales</li>
+                        <li>Terapia hormonal de reemplazo</li>
+                        <li>Exposición a químicos ambientales</li>
+                    </ul>
+                </div>
+                
+                <div class="info-card animate-on-scroll">
+                    <h3>Beneficios de la Detección Temprana</h3>
+                    <ul>
+                        <li>40% de reducción en mortalidad</li>
+                        <li>Tratamientos menos invasivos</li>
+                        <li>Mejores tasas de supervivencia</li>
+                        <li>Menor costo emocional y económico</li>
+                        <li>Preservación de la calidad de vida</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Survey Results Section -->
+    <section id="survey-results" class="survey-results">
+        <div class="container">
+            <h2 class="section__title animate-on-scroll">Resultados de Investigación</h2>
+            
+            <div class="results-grid">
+                <div class="chart-container animate-on-scroll" style="position: relative; height: 400px;">
+                    <h3>Conocimiento y Práctica del Autoexamen</h3>
+                    <canvas id="surveyChart"></canvas>
+                </div>
+                
+                <div class="insights-container animate-on-scroll">
+                    <h3>Análisis de Brechas Identificadas</h3>
+                    <div class="insight-items">
+                        <div class="insight-item">
+                            <div class="insight-stat">58.8%</div>
+                            <p>Conoce la técnica correcta</p>
+                            <span class="insight-note">4 de cada 10 mujeres desconocen la técnica correcta</span>
+                        </div>
+                        <div class="insight-item">
+                            <div class="insight-stat">41.2%</div>
+                            <p>Realiza el autoexamen mensualmente</p>
+                            <span class="insight-note">Menos de la mitad practica el autoexamen regularmente</span>
+                        </div>
+                        <div class="insight-item">
+                            <div class="insight-stat">34.1%</div>
+                            <p>Se siente segura realizándolo</p>
+                            <span class="insight-note">Falta de confianza para realizar la técnica</span>
+                        </div>
+                        <div class="insight-item">
+                            <div class="insight-stat">84.2%</div>
+                            <p>Consulta médico ante dudas</p>
+                            <span class="insight-note">Alta disposición a consultar profesionales</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <h4>Contacto</h4>
+                    <p><a href="https://www.liceofesan.edu.co/" target="_blank">www.liceofesan.edu.co</a></p>
+                </div>
+                
+                <div class="footer__section">
+                    <h4>Créditos</h4>
+                    <p>Proyecto de grado: Manuela López Medina-1102</p>
+                </div>
+            </div>
+            
+            <div class="footer__quote">
+                <p>"Para ver claro, basta con cambiar la dirección de la mirada."</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
